@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Deepwood Labs</title>
-    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
     <header>
@@ -12,14 +12,66 @@
             <img src="images/logo.jpg" alt="Deepwood Labs logo">
             <span>Deepwood Labs</spa n>
         </a>
-        <nav>
-            <ul>
+        <nav aria-label="Main">
+            <ul class="nav-links">
                 <li><a href="index.html" aria-current="page">Home</a></li>
-                <li><a href="about.html" >About</a></li>
+                <li><a href="about.html">About</a></li>
                 <li><a href="projects.html">Projects</a></li>
-                <li><a href="contact.html">Contact</a></li>
             </ul>
+            <a href="contact.html" class="nav-contact">Contact</a>
+            <details class="nav-menu">
+                <summary>
+                    <span class="hamburger" aria-hidden="true"></span>
+                    <span class="visually-hidden">Menu</span>
+                </summary>
+                <ul>
+                    <li><a href="index.html" aria-current="page">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                </ul>
+            </details>
         </nav>
     </header>
-</body>
+
+    <main>
+        <section class="hero">
+            <h1>Building human-centered AI,<br>one experiment at a time.</h1>
+            <p>
+                Deepwood Labs is an early-stage software studio exploring what AI tools
+                should feel like when human-centered ethical AI comes first.
+            </p>
+            <a href="projects.html" class="button">See AI projects</a>
+        </section>
+
+        <section class="featured">
+            <h2>Featured Projects</h2>
+            <div class="card-grid">
+                <article class="card">
+                    <img src="images/amigo-hero.jpg" alt="A boy practices violin at home while a cartoon conductor on a solar-powered tablet coaches him and his mother watches proudly.">
+                    <h3>Amigo</h3>
+                    <p>An AI music companion that brings music education to kids who have been left out of it, with offline use, solar charging, privacy built for minors, and lessons shaped by each child's culture.</p>
+                    <a href="projects.html#amigo">Read the case study &rarr;</a>
+                </article>
+                <article class="card">
+                    <img src="images/bakery-hero.jpg" alt="A woman happily rolls out dough in a cozy kitchen beside a laptop showing a padlock shield and a locked wooden recipe box.">
+                    <h3>Bakery</h3>
+                    <p>A browser extension concept that shows who is taking your data as customers in your own bakery, so invisible trackers become easy to see and privacy wins feel rewarding.</p>
+                    <a href="projects.html#bakery">Read the case study &rarr;</a>
+                </article>
+                <article class="card">
+                    <img src="images/magic-hero.jpg" alt="Friends play a fantasy card game at a cozy table; one player wears headphones around her neck and plays from a color-coded mat.">
+                    <h3>Magic</h3>
+                    <p>A companion app concept that tracks Magic: The Gathering triggers and board state so neurodivergent players can stay in the game, with a "UI loudness" slider that lets each player choose how much help they get.</p>
+                    <a href="projects.html#magic">Read the case study &rarr;</a>
+                </article>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Interested in Deepwood Labs? <a href="contact.html">Let's connect.</a></p>
+        <p><a href="mailto:elizfish@ttu.edu">elizfish@ttu.edu</a></p>
+        <p>Student portfolio project &middot; CMPA 3304 &middot; Not affiliated with any employer.</p>
+    </footer>
+</body> 
 </html>
